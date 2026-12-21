@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+
+capture.jpg
+answer.mp3
+env.json
